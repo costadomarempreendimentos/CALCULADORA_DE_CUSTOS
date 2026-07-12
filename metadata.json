@@ -1,0 +1,6 @@
+{
+  "name": "Calculadora de Custos de Construção",
+  "description": "Simulador interativo para planejar cômodos e comparar custos de métodos construtivos no Brasil (Convencional, Steel Frame, EPS e Madeira Pré-fabricada) com análise de IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
